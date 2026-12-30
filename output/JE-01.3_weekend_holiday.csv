@@ -1,0 +1,21 @@
+journal_id,posting_date,entered_at,source,user_id,accounts,amount,description,counterparty,doc_ref,reason,triage
+JE-000001,2025-01-01,2025-01-01 06:22,BNK,SYSTEM,Dr 6900 / Cr 1200,66.84,Bank charges,,,Bank holiday: New Year's Day,scheduled or system
+JE-000577,2025-02-01,2025-02-01 06:06,BNK,SYSTEM,Dr 6900 / Cr 1200,86.34,Bank charges,,,Saturday,scheduled or system
+JE-000578,2025-01-31,2025-02-01 10:08,MAN,FC01,Dr 6450 / Cr 1150,862.50,Insurance prepayment release Jan 2025,,,Saturday,keyed by a user
+JE-000579,2025-01-31,2025-02-01 10:09,MAN,FC01,Dr 6100 / Cr 2150,1236.60,Utilities accrual Jan 2025 - estimate from meter readings,,,Saturday,keyed by a user
+JE-000580,2025-01-31,2025-02-01 10:12,MAN,FC01,Dr 6500 / Cr 2150,1500.00,Audit fee accrual Jan 2025,,,Saturday,keyed by a user
+JE-000795,2025-02-09,2025-02-09 01:20,MAN,AP01,Dr 5000 / Cr 2100,3481.20,Supplier adj,,,Sunday,keyed by a user
+JE-001455,2025-03-01,2025-03-01 06:22,BNK,SYSTEM,Dr 6900 / Cr 1200,72.87,Bank charges,,,Saturday,scheduled or system
+JE-002617,2025-04-05,2025-04-05 21:05,MAN,FD01,Dr 6700 / Cr 1200,2264.00,Marketing,,,Saturday,keyed by a user
+JE-003053,2025-04-18,2025-04-18 19:45,MAN,FD01,Dr 6800 / Cr 1200,968.30,Sundry,,,Bank holiday: Good Friday,keyed by a user
+JE-003960,2025-05-17,2025-05-17 22:40,MAN,FD01,Dr 6800 / Cr 1200,5000.00,Per FD,,,Saturday,keyed by a user
+JE-004382,2025-05-31,2025-05-31 00:05,SYS,SYSTEM,Dr 8000 / Cr 1010,2316.67,Depreciation May 2025,,,Saturday,scheduled or system
+JE-004383,2025-06-01,2025-06-01 06:16,BNK,SYSTEM,Dr 6900 / Cr 1200,80.49,Bank charges,,,Sunday,scheduled or system
+JE-005998,2025-07-20,2025-07-20 20:15,MAN,AP02,Dr 6300 / Cr 1200,1872.45,Expenses,,,Sunday,keyed by a user
+JE-007397,2025-08-31,2025-08-31 00:05,SYS,SYSTEM,Dr 8000 / Cr 1010,2316.67,Depreciation Aug 2025,,,Sunday,scheduled or system
+JE-007644,2025-09-06,2025-09-06 23:30,MAN,FD01,Dr 2150 / Cr 6500,4410.00,Accrual release,,,Saturday,keyed by a user
+JE-008775,2025-10-12,2025-10-12 21:15,MAN,FD01,Dr 6800 / Cr 2300,9000.00,Reclass,,,Sunday,keyed by a user
+JE-009496,2025-11-01,2025-11-01 06:01,BNK,SYSTEM,Dr 6900 / Cr 1200,54.95,Bank charges,,,Saturday,scheduled or system
+JE-010432,2025-11-30,2025-11-30 00:05,SYS,SYSTEM,Dr 8000 / Cr 1010,2316.67,Depreciation Nov 2025,,,Sunday,scheduled or system
+JE-011338,2025-12-26,2025-12-26 11:30,MAN,FC01,Dr 9999 / Cr 1100,6125.50,Write off,,,Bank holiday: Boxing Day,keyed by a user
+JE-011339,2025-12-31,2025-12-28 23:10,MAN,FD01,Dr 1100 / Cr 4000,25000.00,Year end sales adj,,,Sunday,keyed by a user

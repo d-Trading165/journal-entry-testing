@@ -1,0 +1,99 @@
+anomaly_id,test,journal_id,within_rule,note
+A001,benford,JE-000002,Y,"invoice just under the £5,000 authorisation limit"
+A002,benford,JE-000156,Y,"invoice just under the £5,000 authorisation limit"
+A003,benford,JE-000226,Y,"invoice just under the £5,000 authorisation limit"
+A004,benford,JE-000406,Y,"invoice just under the £5,000 authorisation limit"
+A005,benford,JE-000530,Y,"invoice just under the £5,000 authorisation limit"
+A006,benford,JE-000842,Y,"invoice just under the £5,000 authorisation limit"
+A007,benford,JE-000855,Y,"invoice just under the £5,000 authorisation limit"
+A008,benford,JE-001388,Y,"invoice just under the £5,000 authorisation limit"
+A009,benford,JE-001538,Y,"invoice just under the £5,000 authorisation limit"
+A010,benford,JE-001728,Y,"invoice just under the £5,000 authorisation limit"
+A011,benford,JE-002017,Y,"invoice just under the £5,000 authorisation limit"
+A012,benford,JE-002097,Y,"invoice just under the £5,000 authorisation limit"
+A013,benford,JE-002305,Y,"invoice just under the £5,000 authorisation limit"
+A014,benford,JE-002683,Y,"invoice just under the £5,000 authorisation limit"
+A015,benford,JE-002764,Y,"invoice just under the £5,000 authorisation limit"
+A016,benford,JE-003162,Y,"invoice just under the £5,000 authorisation limit"
+A017,benford,JE-003610,Y,"invoice just under the £5,000 authorisation limit"
+A018,benford,JE-003646,Y,"invoice just under the £5,000 authorisation limit"
+A019,benford,JE-003802,Y,"invoice just under the £5,000 authorisation limit"
+A020,benford,JE-003835,Y,"invoice just under the £5,000 authorisation limit"
+A021,benford,JE-003885,Y,"invoice just under the £5,000 authorisation limit"
+A022,benford,JE-004047,Y,"invoice just under the £5,000 authorisation limit"
+A023,benford,JE-004054,Y,"invoice just under the £5,000 authorisation limit"
+A024,benford,JE-004436,Y,"invoice just under the £5,000 authorisation limit"
+A025,benford,JE-004651,Y,"invoice just under the £5,000 authorisation limit"
+A026,benford,JE-004751,Y,"invoice just under the £5,000 authorisation limit"
+A027,benford,JE-004820,Y,"invoice just under the £5,000 authorisation limit"
+A028,benford,JE-005096,Y,"invoice just under the £5,000 authorisation limit"
+A029,benford,JE-005202,Y,"invoice just under the £5,000 authorisation limit"
+A030,benford,JE-005328,Y,"invoice just under the £5,000 authorisation limit"
+A031,benford,JE-005930,Y,"invoice just under the £5,000 authorisation limit"
+A032,benford,JE-006085,Y,"invoice just under the £5,000 authorisation limit"
+A033,benford,JE-006114,Y,"invoice just under the £5,000 authorisation limit"
+A034,benford,JE-006271,Y,"invoice just under the £5,000 authorisation limit"
+A035,benford,JE-007505,Y,"invoice just under the £5,000 authorisation limit"
+A036,benford,JE-007959,Y,"invoice just under the £5,000 authorisation limit"
+A037,benford,JE-007962,Y,"invoice just under the £5,000 authorisation limit"
+A038,benford,JE-008037,Y,"invoice just under the £5,000 authorisation limit"
+A039,benford,JE-008132,Y,"invoice just under the £5,000 authorisation limit"
+A040,benford,JE-008588,Y,"invoice just under the £5,000 authorisation limit"
+A041,benford,JE-008616,Y,"invoice just under the £5,000 authorisation limit"
+A042,benford,JE-008625,Y,"invoice just under the £5,000 authorisation limit"
+A043,benford,JE-008638,Y,"invoice just under the £5,000 authorisation limit"
+A044,benford,JE-008639,Y,"invoice just under the £5,000 authorisation limit"
+A045,benford,JE-009014,Y,"invoice just under the £5,000 authorisation limit"
+A046,benford,JE-009339,Y,"invoice just under the £5,000 authorisation limit"
+A047,benford,JE-009644,Y,"invoice just under the £5,000 authorisation limit"
+A048,benford,JE-010077,Y,"invoice just under the £5,000 authorisation limit"
+A049,duplicate_exact,JE-000361,Y,"same supplier, reference and amount as invoice IN/56016"
+A050,duplicate_exact,JE-002094,Y,"same supplier, reference and amount as invoice INV-87402"
+A051,duplicate_exact,JE-003790,Y,"same supplier, reference and amount as invoice INV-65249"
+A052,duplicate_exact,JE-005420,Y,"same supplier, reference and amount as invoice INV-75924"
+A053,duplicate_exact,JE-006556,Y,"same supplier, reference and amount as invoice INV-83278"
+A054,duplicate_exact,JE-008359,Y,"same supplier, reference and amount as invoice INV-15182"
+A055,duplicate_near,JE-001859,Y,copy of invoice INV-28520: digit 0 typed as letter O
+A056,duplicate_near,JE-004465,Y,copy of invoice INV-82874: leading zeros added
+A057,duplicate_near,JE-004747,Y,copy of invoice INV-83273: suffix A added
+A058,duplicate_near,JE-006508,Y,copy of invoice INV-86359: dash removed
+A059,duplicate_near,JE-008142,N,"copy of invoice INV-69481: suffix -1 added and re-entered 40 days later, outside the 14-day window"
+A060,duplicate_payment,JE-001172,Y,payment of planted duplicate invoice IN/56016 (SUP-056)
+A061,duplicate_payment,JE-003046,Y,payment of planted duplicate invoice INV-2852O (SUP-026)
+A062,duplicate_payment,JE-003214,Y,payment of planted duplicate invoice INV-87402 (SUP-038)
+A063,duplicate_payment,JE-004804,Y,payment of planted duplicate invoice INV-65249 (SUP-028)
+A064,duplicate_payment,JE-005513,Y,payment of planted duplicate invoice INV-0082874 (SUP-009)
+A065,duplicate_payment,JE-005955,Y,payment of planted duplicate invoice INV-83273A (SUP-011)
+A066,duplicate_payment,JE-006683,Y,payment of planted duplicate invoice INV-75924 (SUP-014)
+A067,duplicate_payment,JE-007594,Y,payment of planted duplicate invoice INV86359 (SUP-063)
+A068,duplicate_payment,JE-007632,Y,payment of planted duplicate invoice INV-83278 (SUP-011)
+A069,duplicate_payment,JE-009238,N,payment of planted duplicate invoice INV-69481-1 (SUP-010)
+A070,duplicate_payment,JE-009477,Y,payment of planted duplicate invoice INV-15182 (SUP-031)
+A071,round_sum,JE-001758,Y,one-off round-sum manual journal
+A072,round_sum,JE-003960,Y,one-off round-sum manual journal
+A073,round_sum,JE-004952,Y,one-off round-sum manual journal
+A074,round_sum,JE-008205,Y,one-off round-sum manual journal
+A075,round_sum,JE-008775,Y,one-off round-sum manual journal
+A076,round_sum,JE-010123,N,"£7,500: round, but not a multiple of the £1,000 unit the test uses"
+A077,round_sum,JE-010710,Y,one-off round-sum manual journal
+A078,round_sum,JE-011339,Y,one-off round-sum manual journal
+A079,round_sum,JE-011449,Y,one-off round-sum manual journal
+A080,sequence_gap_journal,JE-002388,Y,"journal number missing from the listing, not in the void log"
+A081,sequence_gap_journal,JE-003029,Y,"journal number missing from the listing, not in the void log"
+A082,sequence_gap_journal,JE-007828,Y,"journal number missing from the listing, not in the void log"
+A083,sequence_gap_journal,JE-007829,Y,"journal number missing from the listing, not in the void log"
+A084,sequence_gap_journal,JE-007830,Y,"journal number missing from the listing, not in the void log"
+A085,sequence_gap_sales_invoice,SI-00286,Y,"sales invoice number missing from the listing, not in the void log"
+A086,sequence_gap_sales_invoice,SI-00385,Y,"sales invoice number missing from the listing, not in the void log"
+A087,sequence_gap_sales_invoice,SI-01581,Y,"sales invoice number missing from the listing, not in the void log"
+A088,sequence_gap_sales_invoice,SI-01582,Y,"sales invoice number missing from the listing, not in the void log"
+A089,weekend_holiday,JE-000795,Y,keyed by a user on a weekend or bank holiday
+A090,weekend_holiday,JE-002617,Y,keyed by a user on a weekend or bank holiday
+A091,weekend_holiday,JE-003053,Y,keyed by a user on a weekend or bank holiday
+A092,weekend_holiday,JE-003960,Y,keyed by a user on a weekend or bank holiday
+A093,weekend_holiday,JE-005998,Y,keyed by a user on a weekend or bank holiday
+A094,weekend_holiday,JE-007644,Y,keyed by a user on a weekend or bank holiday
+A095,weekend_holiday,JE-008775,Y,keyed by a user on a weekend or bank holiday
+A096,weekend_holiday,JE-009980,N,"keyed at 23:52 on a Friday: out of hours, but a working day"
+A097,weekend_holiday,JE-011338,Y,keyed by a user on a weekend or bank holiday
+A098,weekend_holiday,JE-011339,Y,keyed by a user on a weekend or bank holiday

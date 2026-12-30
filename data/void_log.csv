@@ -1,0 +1,4 @@
+doc_type,number,voided_on,reason,authorised_by
+JOURNAL,JE-005625,2025-07-08,Keyed in error and voided before posting,FC01
+JOURNAL,JE-007861,2025-09-12,Keyed in error and voided before posting,FC01
+SALES_INVOICE,SI-00614,2025-03-14,Raised to wrong customer; cancelled and re-raised,FC01

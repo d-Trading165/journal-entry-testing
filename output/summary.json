@@ -1,0 +1,316 @@
+{
+  "entity": "Tidewater Wholesale Ltd",
+  "period_start": "2025-01-01",
+  "period_end": "2025-12-31",
+  "completeness": {
+    "journals": 11486,
+    "lines": 29153,
+    "total_debits": 2835988815,
+    "total_credits": 2835988815,
+    "unbalanced_journals": [],
+    "lines_not_debit_xor_credit": [],
+    "lines_on_unknown_accounts": [],
+    "journals_posted_outside_period": [],
+    "accounts_agreed_to_trial_balance": 30,
+    "accounts_in_trial_balance": 30,
+    "trial_balance_differences": [],
+    "first_entered": "2025-01-01T06:22:12",
+    "last_entered": "2026-01-06T12:55:45"
+  },
+  "sources": {
+    "BNK": {
+      "journals": 30,
+      "value": 22285197
+    },
+    "CR": {
+      "journals": 2266,
+      "value": 714127128
+    },
+    "MAN": {
+      "journals": 137,
+      "value": 25401913
+    },
+    "PAY": {
+      "journals": 12,
+      "value": 51823997
+    },
+    "PI": {
+      "journals": 3157,
+      "value": 558741485
+    },
+    "PP": {
+      "journals": 2872,
+      "value": 512241403
+    },
+    "SI": {
+      "journals": 3000,
+      "value": 948587688
+    },
+    "SYS": {
+      "journals": 12,
+      "value": 2780004
+    }
+  },
+  "manual_journals_by_user": {
+    "AP01": 30,
+    "AP02": 1,
+    "AR01": 15,
+    "FC01": 80,
+    "FD01": 11
+  },
+  "manual_journals_crediting_sales": 2,
+  "manual_journals_for_follow_up_by_user": {
+    "AP01": 1,
+    "AP02": 1,
+    "FC01": 8,
+    "FD01": 9
+  },
+  "all_journals_by_user": {
+    "AP01": 1589,
+    "AP02": 1599,
+    "AR01": 1484,
+    "AR02": 1531,
+    "FC01": 2958,
+    "FD01": 11,
+    "PAY01": 12,
+    "SYSTEM": 2302
+  },
+  "duplicates": {
+    "invoice_pairs_keyed_by_different_users": true,
+    "exact_groups": 12,
+    "exact_groups_by_source": {
+      "PI": 6,
+      "PP": 6
+    },
+    "exact_duplicate_invoice_value": 698063,
+    "exact_duplicate_payment_value": 698063,
+    "near_pairs": 18,
+    "near_pairs_by_source": {
+      "PI": 9,
+      "PP": 9
+    },
+    "near_invoice_pairs_same_ref_once_normalised": 3,
+    "near_invoice_value": 1829181,
+    "near_invoice_same_ref_value": 480960,
+    "near_window_days": 14
+  },
+  "round_sums": {
+    "unit": 100000,
+    "flagged": 44,
+    "by_triage": {
+      "manual one-off": 10,
+      "non-manual source": 10,
+      "recurring series": 24
+    },
+    "manual_one_off_value": 12800000,
+    "manual_one_off_by_user": {
+      "FC01": 4,
+      "FD01": 6
+    },
+    "manual_one_off_in_last_month": 3,
+    "manual_one_off_crediting_sales": 2,
+    "manual_one_off_crediting_sales_value": 6500000,
+    "manual_one_off_crediting_sales_in_last_month": 2
+  },
+  "weekend": {
+    "flagged": 20,
+    "by_triage": {
+      "keyed by a user": 12,
+      "scheduled or system": 8
+    },
+    "keyed_by_user": {
+      "AP01": 1,
+      "AP02": 1,
+      "FC01": 4,
+      "FD01": 6
+    },
+    "keyed_value": 6172055,
+    "posting_dates_on_non_working_days": 25
+  },
+  "sequence": {
+    "journal": {
+      "first": "JE-000001",
+      "last": "JE-011493",
+      "present": 11486,
+      "missing": [
+        "JE-002388",
+        "JE-003029",
+        "JE-005625",
+        "JE-007828",
+        "JE-007829",
+        "JE-007830",
+        "JE-007861"
+      ],
+      "repeated": [],
+      "explained_by_void_log": [
+        "JE-005625",
+        "JE-007861"
+      ],
+      "unexplained": [
+        "JE-002388",
+        "JE-003029",
+        "JE-007828",
+        "JE-007829",
+        "JE-007830"
+      ],
+      "unexplained_runs": [
+        "JE-002388",
+        "JE-003029",
+        "JE-007828 to JE-007830"
+      ]
+    },
+    "sales_invoice": {
+      "first": "SI-00001",
+      "last": "SI-03005",
+      "present": 3000,
+      "missing": [
+        "SI-00286",
+        "SI-00385",
+        "SI-00614",
+        "SI-01581",
+        "SI-01582"
+      ],
+      "repeated": [],
+      "explained_by_void_log": [
+        "SI-00614"
+      ],
+      "unexplained": [
+        "SI-00286",
+        "SI-00385",
+        "SI-01581",
+        "SI-01582"
+      ],
+      "unexplained_runs": [
+        "SI-00286",
+        "SI-00385",
+        "SI-01581 to SI-01582"
+      ]
+    },
+    "void_log_entries": 3
+  },
+  "benford": {
+    "population": "purchase invoices, gross value of each invoice",
+    "invoices": 3157,
+    "recurring_series_invoices_removed": 84,
+    "recurring_series": 7,
+    "all_invoices_first_two": {
+      "n": 3157,
+      "chi_square": 228.42,
+      "degrees_of_freedom": 89,
+      "p_value": 3.25e-14,
+      "mad": 0.00204,
+      "mad_expected_from_noise": 0.00141,
+      "conformity": "marginally acceptable conformity",
+      "z_threshold": 3.26,
+      "flagged_digits": [
+        43,
+        49,
+        50,
+        72,
+        79
+      ]
+    },
+    "excluding_recurring_first_digit": {
+      "n": 3073,
+      "chi_square": 18.07,
+      "degrees_of_freedom": 8,
+      "p_value": 0.0207,
+      "mad": 0.00561,
+      "mad_expected_from_noise": 0.00424,
+      "conformity": "close conformity",
+      "z_threshold": 2.54,
+      "flagged_digits": []
+    },
+    "excluding_recurring_first_two": {
+      "n": 3073,
+      "chi_square": 186.68,
+      "degrees_of_freedom": 89,
+      "p_value": 6.67e-09,
+      "mad": 0.00191,
+      "mad_expected_from_noise": 0.00143,
+      "conformity": "marginally acceptable conformity",
+      "z_threshold": 3.26,
+      "flagged_digits": [
+        49
+      ]
+    },
+    "sales_invoices_first_two": {
+      "n": 3000,
+      "chi_square": 83.05,
+      "degrees_of_freedom": 89,
+      "p_value": 0.658,
+      "mad": 0.00135,
+      "mad_expected_from_noise": 0.00145,
+      "conformity": "acceptable conformity",
+      "z_threshold": 3.26,
+      "flagged_digits": []
+    },
+    "flagged_buckets": [
+      {
+        "digits": 49,
+        "observed": 68,
+        "expected": 27.0,
+        "z": 7.84,
+        "top_suppliers": [
+          {
+            "supplier": "SUP-097",
+            "invoices": 12
+          },
+          {
+            "supplier": "SUP-061",
+            "invoices": 12
+          },
+          {
+            "supplier": "SUP-009",
+            "invoices": 6
+          }
+        ],
+        "by_user": {
+          "AP01": 20,
+          "AP02": 48
+        }
+      }
+    ],
+    "just_under_limit": {
+      "limit": 500000,
+      "band_from": 475000,
+      "band_to": 525000,
+      "invoices_under": 65,
+      "invoices_over": 15,
+      "value_under": 31900127,
+      "top_three_suppliers": [
+        {
+          "supplier": "SUP-097",
+          "invoices_under": 16,
+          "invoices_in_year": 22
+        },
+        {
+          "supplier": "SUP-061",
+          "invoices_under": 16,
+          "invoices_in_year": 29
+        },
+        {
+          "supplier": "SUP-133",
+          "invoices_under": 16,
+          "invoices_in_year": 22
+        }
+      ],
+      "top_three_share": 48,
+      "by_user": {
+        "AP01": 7,
+        "AP02": 58
+      },
+      "top_three_by_user": {
+        "AP02": 48
+      },
+      "top_three_value": 23554131
+    }
+  },
+  "multiple_tests": {
+    "journals": 3,
+    "by_user": {
+      "FD01": 3
+    },
+    "value": 3900000
+  }
+}

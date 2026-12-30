@@ -1,0 +1,31 @@
+account_code,account_name,type
+1000,Fixed assets - cost,Asset
+1010,Accumulated depreciation,Asset
+1100,Trade debtors,Asset
+1150,Prepayments,Asset
+1200,Bank current account,Asset
+1210,Bank deposit account,Asset
+1300,Stock,Asset
+2100,Trade creditors,Liability
+2150,Accruals,Liability
+2200,VAT control,Liability
+2210,PAYE and NIC control,Liability
+2300,Director's loan account,Liability
+4000,Sales,Income
+5000,Cost of sales - purchases,Expense
+6000,Rent,Expense
+6100,Utilities,Expense
+6200,Software and subscriptions,Expense
+6300,Motor and travel,Expense
+6400,Repairs and maintenance,Expense
+6450,Insurance,Expense
+6500,Professional fees,Expense
+6600,Consultancy fees,Expense
+6700,Marketing,Expense
+6800,Sundry expenses,Expense
+6850,Bad debts,Expense
+6900,Bank charges,Expense
+7000,Wages and salaries,Expense
+7100,Employer NIC and pension,Expense
+8000,Depreciation charge,Expense
+9999,Suspense,Liability

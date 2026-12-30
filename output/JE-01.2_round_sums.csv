@@ -1,0 +1,45 @@
+journal_id,posting_date,entered_at,source,user_id,accounts,amount,description,counterparty,doc_ref,round_amount,triage
+JE-000037,2025-01-02,2025-01-02 17:25,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19195,SUP-001,INV-19195,6000.00,recurring series
+JE-000248,2025-01-15,2025-01-15 06:13,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-000604,2025-02-03,2025-02-03 13:26,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19213,SUP-001,INV-19213,6000.00,recurring series
+JE-001018,2025-02-17,2025-02-17 06:17,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-001086,2025-02-19,2025-02-19 11:23,BNK,FC01,Dr 1210 / Cr 1200,30000.00,Transfer to deposit account,,,30000.00,non-manual source
+JE-001472,2025-03-03,2025-03-03 08:54,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19233,SUP-001,INV-19233,6000.00,recurring series
+JE-001713,2025-03-10,2025-03-10 11:30,PI,AP02,Dr 6500+2200 / Cr 2100,2400.00,Purchase invoice A-51442,SUP-008,A-51442,2000.00,non-manual source
+JE-001758,2025-03-11,2025-03-11 16:42,MAN,FD01,Dr 6600 / Cr 2150,10000.00,Adjustment,,,10000.00,manual one-off
+JE-001950,2025-03-17,2025-03-17 06:28,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-002428,2025-04-01,2025-04-01 10:28,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19240,SUP-001,INV-19240,6000.00,recurring series
+JE-002898,2025-04-15,2025-04-15 06:22,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-003384,2025-04-30,2025-04-30 12:27,BNK,FC01,Dr 1210 / Cr 1200,30000.00,Transfer to deposit account,,,30000.00,non-manual source
+JE-003427,2025-05-01,2025-05-01 17:00,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19268,SUP-001,INV-19268,6000.00,recurring series
+JE-003629,2025-05-08,2025-05-08 10:57,BNK,FC01,Dr 1210 / Cr 1200,30000.00,Transfer to deposit account,,,30000.00,non-manual source
+JE-003838,2025-05-15,2025-05-15 06:16,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-003960,2025-05-17,2025-05-17 22:40,MAN,FD01,Dr 6800 / Cr 1200,5000.00,Per FD,,,5000.00,manual one-off
+JE-004434,2025-06-02,2025-06-02 14:19,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19288,SUP-001,INV-19288,6000.00,recurring series
+JE-004478,2025-06-04,2025-06-04 09:16,BNK,FC01,Dr 1210 / Cr 1200,40000.00,Transfer to deposit account,,,40000.00,non-manual source
+JE-004695,2025-06-10,2025-06-10 15:27,PI,AP02,Dr 6500+2200 / Cr 2100,2400.00,Purchase invoice A-51476,SUP-008,A-51476,2000.00,non-manual source
+JE-004854,2025-06-16,2025-06-16 06:14,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-004952,2025-06-19,2025-06-19 11:05,MAN,FC01,Dr 9999 / Cr 1200,15000.00,Misc,,,15000.00,manual one-off
+JE-005356,2025-07-01,2025-07-01 16:44,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19321,SUP-001,INV-19321,6000.00,recurring series
+JE-005826,2025-07-15,2025-07-15 06:24,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-005869,2025-07-16,2025-07-16 10:10,MAN,FC01,Dr 6850 / Cr 1100,3000.00,"Bad debt provision - CUS-044 in administration, per administrator's letter",,,3000.00,manual one-off
+JE-006388,2025-08-01,2025-08-01 08:39,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19335,SUP-001,INV-19335,6000.00,recurring series
+JE-006874,2025-08-15,2025-08-15 06:26,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-007442,2025-09-01,2025-09-01 15:06,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19349,SUP-001,INV-19349,6000.00,recurring series
+JE-007752,2025-09-10,2025-09-10 14:48,PI,AP02,Dr 6500+2200 / Cr 2100,2400.00,Purchase invoice A-51477,SUP-008,A-51477,2000.00,non-manual source
+JE-007888,2025-09-15,2025-09-15 06:06,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-008205,2025-09-24,2025-09-24 17:48,MAN,FD01,Dr 6600 / Cr 2150,12000.00,Consultancy accrual,,,12000.00,manual one-off
+JE-008413,2025-10-01,2025-10-01 16:33,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19350,SUP-001,INV-19350,6000.00,recurring series
+JE-008663,2025-10-09,2025-10-09 09:49,MAN,FC01,Dr 5000 / Cr 1300,2000.00,Stock obsolescence provision - slow-moving lines per Q3 count,,,2000.00,manual one-off
+JE-008775,2025-10-12,2025-10-12 21:15,MAN,FD01,Dr 6800 / Cr 2300,9000.00,Reclass,,,9000.00,manual one-off
+JE-008840,2025-10-14,2025-10-14 14:50,BNK,FC01,Dr 1210 / Cr 1200,30000.00,Transfer to deposit account,,,30000.00,non-manual source
+JE-008847,2025-10-15,2025-10-15 06:17,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-009529,2025-11-03,2025-11-03 13:19,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19363,SUP-001,INV-19363,6000.00,recurring series
+JE-009558,2025-11-04,2025-11-04 11:09,BNK,FC01,Dr 1210 / Cr 1200,50000.00,Transfer to deposit account,,,50000.00,non-manual source
+JE-009986,2025-11-17,2025-11-17 06:11,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-010467,2025-12-01,2025-12-01 12:38,PI,AP01,Dr 6000+2200 / Cr 2100,7200.00,Purchase invoice INV-19387,SUP-001,INV-19387,6000.00,recurring series
+JE-010710,2025-12-08,2025-12-08 09:12,MAN,FC01,Dr 6500 / Cr 2150,7000.00,Fees,,,7000.00,manual one-off
+JE-010790,2025-12-10,2025-12-10 13:04,PI,AP02,Dr 6500+2200 / Cr 2100,2400.00,Purchase invoice A-51509,SUP-008,A-51509,2000.00,non-manual source
+JE-010939,2025-12-15,2025-12-15 06:22,BNK,SYSTEM,Dr 2300 / Cr 1200,1000.00,Standing order - director's loan repayment,,,1000.00,recurring series
+JE-011339,2025-12-31,2025-12-28 23:10,MAN,FD01,Dr 1100 / Cr 4000,25000.00,Year end sales adj,,,25000.00,manual one-off
+JE-011449,2025-12-30,2025-12-30 18:20,MAN,FD01,Dr 1100 / Cr 4000,40000.00,Sales adjustment,,,40000.00,manual one-off

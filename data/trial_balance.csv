@@ -1,0 +1,31 @@
+account_code,account_name,debit,credit
+1000,Fixed assets - cost,0.00,0.00
+1010,Accumulated depreciation,0.00,27800.04
+1100,Trade debtors,9550876.88,7150396.78
+1150,Prepayments,0.00,10350.00
+1200,Bank current account,7141271.28,5705759.49
+1210,Bank deposit account,210000.00,0.00
+1300,Stock,0.00,15417.66
+2100,Trade creditors,5122414.03,5590896.05
+2150,Accruals,4410.00,67496.64
+2200,VAT control,931235.56,1580979.43
+2210,PAYE and NIC control,0.00,185801.23
+2300,Director's loan account,12000.00,9000.00
+4000,Sales,0.00,7969897.45
+5000,Cost of sales - purchases,2159874.83,9981.00
+6000,Rent,72000.00,0.00
+6100,Utilities,60495.46,6284.79
+6200,Software and subscriptions,1042127.25,4833.77
+6300,Motor and travel,504993.27,4660.66
+6400,Repairs and maintenance,486914.09,5435.31
+6450,Insurance,10350.00,0.00
+6500,Professional fees,174732.70,6258.67
+6600,Consultancy fees,99524.36,0.00
+6700,Marketing,187732.66,8639.18
+6800,Sundry expenses,17918.30,0.00
+6850,Bad debts,3000.00,0.00
+6900,Bank charges,851.97,0.00
+7000,Wages and salaries,455395.45,0.00
+7100,Employer NIC and pension,62844.52,0.00
+8000,Depreciation charge,27800.04,0.00
+9999,Suspense,21125.50,0.00

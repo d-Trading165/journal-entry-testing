@@ -1,0 +1,9 @@
+user_id,role
+AR01,Sales ledger clerk
+AR02,Sales ledger clerk
+AP01,Purchase ledger clerk
+AP02,Purchase ledger clerk
+PAY01,Payroll bureau import
+FC01,Financial controller
+FD01,Finance director
+SYSTEM,Scheduled jobs and the bank feed

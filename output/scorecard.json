@@ -1,0 +1,186 @@
+{
+  "tests": [
+    {
+      "test": "1a Duplicate invoices, exact",
+      "rule": "same supplier, reference and amount",
+      "planted": 6,
+      "planted_inside_rule": 6,
+      "planted_found": 6,
+      "planted_missed": [],
+      "items_flagged": 6,
+      "unit": "pairs",
+      "items_for_follow_up": 6,
+      "planted_in_follow_up": 6,
+      "items_containing_planted": 6
+    },
+    {
+      "test": "1b Duplicate invoices, near",
+      "rule": "same supplier and amount, different reference, within 14 days",
+      "planted": 5,
+      "planted_inside_rule": 4,
+      "planted_found": 4,
+      "planted_missed": [
+        "JE-008142"
+      ],
+      "items_flagged": 9,
+      "unit": "pairs",
+      "items_for_follow_up": 9,
+      "planted_in_follow_up": 4,
+      "items_containing_planted": 4
+    },
+    {
+      "test": "1c Duplicate payments",
+      "rule": "either rule above, applied to supplier payments",
+      "planted": 11,
+      "planted_inside_rule": 10,
+      "planted_found": 10,
+      "planted_missed": [
+        "JE-009238"
+      ],
+      "items_flagged": 15,
+      "unit": "pairs",
+      "items_for_follow_up": 15,
+      "planted_in_follow_up": 10,
+      "items_containing_planted": 10
+    },
+    {
+      "test": "2 Round sums",
+      "rule": "a line that is an exact multiple of \u00a31,000",
+      "planted": 9,
+      "planted_inside_rule": 8,
+      "planted_found": 8,
+      "planted_missed": [
+        "JE-010123"
+      ],
+      "items_flagged": 44,
+      "unit": "journals",
+      "items_for_follow_up": 10,
+      "planted_in_follow_up": 8,
+      "items_containing_planted": 8
+    },
+    {
+      "test": "3 Weekend and bank-holiday entries",
+      "rule": "entered on a Saturday, Sunday or bank holiday",
+      "planted": 10,
+      "planted_inside_rule": 9,
+      "planted_found": 9,
+      "planted_missed": [
+        "JE-009980"
+      ],
+      "items_flagged": 20,
+      "unit": "journals",
+      "items_for_follow_up": 12,
+      "planted_in_follow_up": 9,
+      "items_containing_planted": 9
+    },
+    {
+      "test": "4a Journal number gaps",
+      "rule": "number absent between the first and last seen",
+      "planted": 5,
+      "planted_inside_rule": 5,
+      "planted_found": 5,
+      "planted_missed": [],
+      "items_flagged": 7,
+      "unit": "numbers",
+      "items_for_follow_up": 5,
+      "planted_in_follow_up": 5,
+      "items_containing_planted": 5
+    },
+    {
+      "test": "4b Sales invoice number gaps",
+      "rule": "number absent between the first and last seen",
+      "planted": 4,
+      "planted_inside_rule": 4,
+      "planted_found": 4,
+      "planted_missed": [],
+      "items_flagged": 5,
+      "unit": "numbers",
+      "items_for_follow_up": 4,
+      "planted_in_follow_up": 4,
+      "items_containing_planted": 4
+    },
+    {
+      "test": "5a Benford, flagged first-two digits",
+      "rule": "invoices in a digit group flagged after Bonferroni",
+      "planted": 48,
+      "planted_inside_rule": 48,
+      "planted_found": 30,
+      "planted_missed": [
+        "JE-000406",
+        "JE-000530",
+        "JE-000842",
+        "JE-002017",
+        "JE-002683",
+        "JE-003646",
+        "JE-004054",
+        "JE-004651",
+        "JE-004820",
+        "JE-005202",
+        "JE-005328",
+        "JE-006114",
+        "JE-007959",
+        "JE-007962",
+        "JE-008132",
+        "JE-008588",
+        "JE-008616",
+        "JE-008625"
+      ],
+      "items_flagged": 68,
+      "unit": "invoices",
+      "items_for_follow_up": 68,
+      "planted_in_follow_up": 30,
+      "items_containing_planted": 30
+    },
+    {
+      "test": "5b Invoices just under the limit",
+      "rule": "gross value within 5% below the \u00a35,000 limit",
+      "planted": 48,
+      "planted_inside_rule": 48,
+      "planted_found": 48,
+      "planted_missed": [],
+      "items_flagged": 65,
+      "unit": "invoices",
+      "items_for_follow_up": 65,
+      "planted_in_follow_up": 48,
+      "items_containing_planted": 48
+    }
+  ],
+  "missed": [
+    {
+      "journal_id": "JE-008142",
+      "why": "copy of invoice INV-69481: suffix -1 added and re-entered 40 days later, outside the 14-day window"
+    },
+    {
+      "journal_id": "JE-009238",
+      "why": "payment of planted duplicate invoice INV-69481-1 (SUP-010)"
+    },
+    {
+      "journal_id": "JE-009980",
+      "why": "keyed at 23:52 on a Friday: out of hours, but a working day"
+    },
+    {
+      "journal_id": "JE-010123",
+      "why": "\u00a37,500: round, but not a multiple of the \u00a31,000 unit the test uses"
+    }
+  ],
+  "control_with_nothing_planted": {
+    "journals": 11352,
+    "exact_duplicate_groups": 0,
+    "near_duplicate_pairs": 10,
+    "round_sum_manual_one_offs": 2,
+    "weekend_entries_keyed_by_a_user": 3,
+    "unexplained_journal_gaps": 0,
+    "unexplained_sales_invoice_gaps": 0,
+    "benford_flagged_digits_all_invoices": [
+      43,
+      50,
+      72,
+      79
+    ],
+    "benford_flagged_digits_excluding_recurring": [],
+    "benford_mad_excluding_recurring": 0.00179,
+    "benford_conformity_excluding_recurring": "acceptable conformity",
+    "invoices_just_under_limit": 17,
+    "invoices_just_over_limit": 15
+  }
+}

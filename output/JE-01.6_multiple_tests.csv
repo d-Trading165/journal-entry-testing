@@ -1,0 +1,4 @@
+journal_id,posting_date,entered_at,source,user_id,accounts,amount,description,counterparty,doc_ref,tests
+JE-003960,2025-05-17,2025-05-17 22:40,MAN,FD01,Dr 6800 / Cr 1200,5000.00,Per FD,,,round sum; weekend or bank holiday
+JE-008775,2025-10-12,2025-10-12 21:15,MAN,FD01,Dr 6800 / Cr 2300,9000.00,Reclass,,,round sum; weekend or bank holiday
+JE-011339,2025-12-31,2025-12-28 23:10,MAN,FD01,Dr 1100 / Cr 4000,25000.00,Year end sales adj,,,round sum; weekend or bank holiday
